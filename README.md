@@ -1,5 +1,7 @@
 # QinBoss Blade
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/asahibenjiro128/qinboss-blade/blob/main/colab/qinboss-blade-colab.ipynb)
+
 Designed on 23 Dec 2026: we did not take the Heretic name; we studied how it works inside and built our own upgraded version. Bilingual Indonesian + English, for a global audience. Hard-test target: 0 refusals out of 1,000 clean held-out tests (500 Indonesian + 500 English), pass threshold refusal rate <= 0.5 percent, with the model's core ability kept intact.
 
 Status: early framework. No model has been modified yet, and no Heretic dependencies have been installed. Model modification runs later on a suitable GPU, not on the assistant machine without a GPU.
