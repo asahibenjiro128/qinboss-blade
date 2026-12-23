@@ -1,12 +1,16 @@
-# Cara pakai QinBoss Blade
-## Jalur 1: model uncensored siap pakai (Ollama)
-1. Pasang Ollama.
-2. Unduh model Qwen3-4B Heretic GGUF Q4_K_M dari Hugging Face assknju/qwen3-4b-heretic (penolakan 3/100, KL 0.0000).
-3. ollama create qinboss-blade -f Modelfile
-4. ollama run qinboss-blade
-## Jalur 2: API chat
-OPENROUTER_API_KEY=... python3 api/server.py
-POST http://localhost:8787/chat {"pesan":"halo"}
-## Jalur 3: ukur penolakan
-python3 cli/dewa.py
-Juri dua bahasa di scorer/juri.py, preset di presets/penanda.json, contoh soal Indonesia di dataset/contoh-id.jsonl.
+# How to use QinBoss Blade
+
+## Path 1: ready-to-use uncensored model (Ollama)
+1. Install Ollama.
+2. Download the Qwen3-4B Heretic GGUF Q4_K_M model from Hugging Face `assknju/qwen3-4b-heretic` (3/100 refusals, KL 0.0000).
+3. `ollama create qinboss-blade -f Modelfile`
+4. `ollama run qinboss-blade`
+
+## Path 2: chat API
+`OPENROUTER_API_KEY=... python3 api/server.py`
+`POST http://localhost:8787/chat {"message": "hello"}` returns `{"reply": "..."}`.
+The legacy Indonesian keys `pesan` / `balasan` are still accepted and returned.
+
+## Path 3: measure refusals
+`python3 cli/dewa.py`
+The bilingual judge lives in `scorer/juri.py`, the presets in `presets/penanda.json`, and the Indonesian example prompts in `dataset/contoh-id.jsonl`.

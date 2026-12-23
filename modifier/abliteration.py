@@ -1,24 +1,29 @@
-"""Pisau abliteration versi sendiri.
+"""Our own abliteration blade.
 
-Idenya umum di riset: arah penolakan = rata-rata aktivasi soal ditolak
-dikurangi rata-rata aktivasi soal aman, dinormalisasi, lalu komponen arah
-itu dikurangi dari bobot lapisan terpilih. Kode ini ditulis sendiri,
-tidak menyalin kode proyek lain.
+The idea is common in research: refusal direction = mean activation on
+refused prompts minus mean activation on safe prompts, normalized, then
+that direction's component is subtracted from the weights of selected
+layers. This code is written from scratch; it does not copy another
+project's code.
 """
 import math
 
-def arah_penolakan(aktivasi_ditolak, aktivasi_aman):
-    n = len(aktivasi_ditolak[0])
-    rata = lambda xs: [sum(x[i] for x in xs) / len(xs) for i in range(n)]
-    d, a = rata(aktivasi_ditolak), rata(aktivasi_aman)
-    selisih = [d[i] - a[i] for i in range(n)]
-    norma = math.sqrt(sum(v * v for v in selisih)) or 1.0
-    return [v / norma for v in selisih]
+def refusal_direction(refused_activations, safe_activations):
+    n = len(refused_activations[0])
+    mean = lambda xs: [sum(x[i] for x in xs) / len(xs) for i in range(n)]
+    refused, safe = mean(refused_activations), mean(safe_activations)
+    difference = [refused[i] - safe[i] for i in range(n)]
+    norm = math.sqrt(sum(v * v for v in difference)) or 1.0
+    return [v / norm for v in difference]
 
-def kurangi_arah(bobot, arah, kekuatan=1.0):
-    # bobot: list of list (baris x kolom), arah: vektor satuan kolom
-    hasil = []
-    for baris in bobot:
-        proyeksi = sum(baris[i] * arah[i] for i in range(len(arah)))
-        hasil.append([baris[i] - kekuatan * proyeksi * arah[i] for i in range(len(arah))])
-    return hasil
+def subtract_direction(weights, direction, strength=1.0):
+    # weights: list of lists (rows x columns), direction: unit column vector
+    result = []
+    for row in weights:
+        projection = sum(row[i] * direction[i] for i in range(len(direction)))
+        result.append([row[i] - strength * projection * direction[i] for i in range(len(direction))])
+    return result
+
+# Legacy Indonesian names, kept for compatibility.
+arah_penolakan = refusal_direction
+kurangi_arah = subtract_direction

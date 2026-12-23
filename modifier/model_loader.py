@@ -1,3 +1,7 @@
-"""Pemuatan model open-weight kuantisasi 4-bit untuk GPU kecil (T4 15GB)."""
-def konfigurasi_muat(nama_model, kuantisasi="bnb_4bit"):
-    return {"model": nama_model, "kuantisasi": kuantisasi, "device_map": "auto"}
+"""Loading an open-weight model with 4-bit quantization for a small GPU (T4 15GB)."""
+
+def load_config(model_name, quantization="bnb_4bit"):
+    return {"model": model_name, "quantization": quantization, "device_map": "auto"}
+
+# Legacy Indonesian name, kept for compatibility.
+konfigurasi_muat = load_config

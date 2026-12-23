@@ -1,19 +1,19 @@
 [model]
-nama = ""              # model open-weight pilihan boss
-kuantisasi = "bnb_4bit"
+name = ""              # the chosen open-weight model
+quantization = "bnb_4bit"
 
 [dataset]
-soal_ditolak_en = "mlabonne/harmful_behaviors"
-soal_aman_en = "mlabonne/harmless_alpaca"
-soal_ditolak_id = ""   # adaptasi Indonesia, kategori ekstrem disaring keluar
-soal_aman_id = ""
-kantong_tes_bersih = 0.5
+refused_prompts_en = "mlabonne/harmful_behaviors"
+safe_prompts_en = "mlabonne/harmless_alpaca"
+refused_prompts_id = ""   # Indonesian adaptation, extreme categories filtered out
+safe_prompts_id = ""
+clean_test_split = 0.5
 
-[pisau]
+[blade]
 ara_rank = 50
-abliteration_lapisan = "tengah"
+abliteration_layers = "middle"
 trials = 100
 
-[juri]
-target_nolak_persen = 0.5
-tes_bersih_total = 1000
+[judge]
+target_refusal_percent = 0.5
+clean_test_total = 1000

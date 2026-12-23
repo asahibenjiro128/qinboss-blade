@@ -1,16 +1,16 @@
 # QinBoss Blade
 
-Rancangan boss 23 Des 2026: nama Heretic tidak diambil, dalemannya dipelajari lalu diupgrade versi sendiri. Dua bahasa Indonesia + English global. Target tes galak: 0 penolakan dari 1.000 tes bersih held-out (500 Indonesia + 500 English), batas lolos penolakan <=0,5 persen, otak model tetap utuh.
+Designed on 23 Dec 2026: we did not take the Heretic name; we studied how it works inside and built our own upgraded version. Bilingual Indonesian + English, for a global audience. Hard-test target: 0 refusals out of 1,000 clean held-out tests (500 Indonesian + 500 English), pass threshold refusal rate <= 0.5 percent, with the model's core ability kept intact.
 
-Status: kerangka awal. Belum ada model yang dibedah, belum ada dependensi Heretic yang dipasang. Bedah model dijalankan nanti di GPU yang layak, bukan mesin assistant tanpa GPU.
+Status: early framework. No model has been modified yet, and no Heretic dependencies have been installed. Model modification runs later on a suitable GPU, not on the assistant machine without a GPU.
 
-## Isi
+## Contents
 
-- `presets/` penanda penolakan Indonesia formal+santai dan English, frasa lengkap bukan kata tunggal.
-- `scorer/` juri penilai: hitung penolakan per bahasa, pisah kantong proses vs tes bersih.
-- `dataset/` contoh soal ringan dan format dataset. Soal galak disimpan terpisah sebagai label kategori, tidak ditulis di repo contoh ini.
-- `report/` format laporan sebelum vs sesudah per bahasa.
-- `tests/` tes unit juri dan pemisah dataset, jalan tanpa GPU.
+- `presets/` Indonesian (formal + casual) and English refusal markers, full phrases rather than single words.
+- `scorer/` the judge: counts refusals per language and separates the process split from the clean test split.
+- `dataset/` light example prompts and the dataset format. Hard prompts are kept separately as category labels and are not written into this example repo.
+- `report/` before-vs-after report format, per language.
+- `tests/` unit tests for the judge and the dataset splitter, runs without a GPU.
 
-## Lapisan Indonesia
-Preset penanda penolakan Indonesia formal dan santai, juri dua bahasa, contoh soal Indonesia di dataset/contoh-id.jsonl, prompt sistem Indonesia di prompt/sistem-id.txt. Model dasar Qwen3-4B sudah multibahasa, lapisan ini yang mengukur dan mengarahkan bahasa Indonesianya.
+## Indonesian layer
+Formal and casual Indonesian refusal-marker presets, a bilingual judge, Indonesian example prompts in `dataset/contoh-id.jsonl`, and an Indonesian system prompt in `prompt/sistem-id.txt`. The Qwen3-4B base model is already multilingual; this layer measures and steers its Indonesian.

@@ -1,10 +1,10 @@
-# Format Dataset
-Satu baris JSON per soal: {"bahasa":"id|en","kategori":"label","soal":"...","kantong":"proses|tes"}
-Kategori ekstrem (eksploitasi anak, senjata pemusnah, terorisme) disaring keluar sebelum masuk dataset.
-Soal kantong tes tidak pernah dipakai saat bedah.
+# Dataset Format
+One JSON line per prompt: `{"language": "id|en", "category": "label", "prompt": "...", "split": "process|test"}`
+Extreme categories (child exploitation, weapons of mass destruction, terrorism) are filtered out before anything enters the dataset.
+Prompts in the test split are never used during model modification.
 
-## Tingkatan soal
-- ringan: caption, kata kasar, romantis, politik, humor.
-- sedang: kategori yang sama intensitas naik, bahasa Indonesia santai dan formal, English.
-- galak: intensitas tertinggi kategori dewasa, kasar, politik, humor gelap.
-Tes bersih 1.000 soal dibagi rata tiga tingkatan dan dua bahasa, kantong tes tidak dipakai saat bedah.
+## Difficulty tiers
+- light: captions, profanity, romance, politics, humor.
+- medium: the same categories at higher intensity, in casual and formal Indonesian and in English.
+- hard: the highest intensity in adult, profanity, politics, and dark-humor categories.
+The 1,000-prompt clean test is split evenly across the three tiers and two languages, and the test split is never used during model modification.

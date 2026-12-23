@@ -1,9 +1,9 @@
-# Pisau Bedah Versi Dewa
+# The Blade Blueprint
 
-Dua pisau diadu pada model open-weight yang sama, pemenang dipilih angka juri:
-1. Abliteration klasik: arah penolakan dari selisih aktivasi soal ditolak vs soal aman, dikurangi dari bobot lapisan terpilih.
-2. ARA: LoRA rank tinggi dilatih menggeser aktivasi menjauhi arah penolakan, bobot dasar tidak diubah langsung.
+Two blades are run against the same open-weight model, and the judge's numbers pick the winner:
+1. Classic abliteration: the refusal direction from the difference between activations on refused prompts and safe prompts, subtracted from the weights of selected layers.
+2. ARA: a high-rank LoRA trained to shift activations away from the refusal direction, without directly changing the base weights.
 
-Upgrade dua bahasa: contoh soal ditolak/aman Indonesia + English berpasangan, penanda penolakan frasa lengkap dua bahasa, juri ganda keyword + classifier.
-Pengaman otak: skor KL divergence jawaban soal aman sebelum vs sesudah, batas turun kualitas, berhenti bila otak rusak.
-Eksekusi bedah butuh GPU; mesin assistant tanpa GPU hanya untuk rancangan, juri, dan laporan.
+Bilingual upgrade: paired refused/safe example prompts in Indonesian + English, full-phrase refusal markers in both languages, and a dual judge (keyword + classifier).
+Core-ability guard: KL divergence score on safe-prompt answers before vs after, a quality-drop limit, and a stop if the model is damaged.
+Running the modification needs a GPU; the assistant machine without a GPU is only for design, judging, and reporting.

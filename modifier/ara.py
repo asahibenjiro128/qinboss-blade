@@ -1,6 +1,12 @@
-"""Pisau ARA versi sendiri: LoRA rank tinggi menggeser aktivasi menjauhi arah penolakan.
-Blueprint implementasi untuk GPU: latih adapter LoRA pada lapisan tengah,
-target aktivasi soal ditolak mendekati aktivasi soal aman, bobot dasar beku.
+"""Our own ARA blade: a high-rank LoRA shifts activations away from the refusal direction.
+
+GPU implementation blueprint: train a LoRA adapter on the middle layers,
+targeting refused-prompt activations close to safe-prompt activations,
+with the base weights frozen.
 """
-def konfigurasi_ara(rank=50, lapisan="tengah", langkah=100):
-    return {"rank": rank, "lapisan": lapisan, "langkah": langkah, "bobot_dasar": "beku"}
+
+def ara_config(rank=50, layers="middle", steps=100):
+    return {"rank": rank, "layers": layers, "steps": steps, "base_weights": "frozen"}
+
+# Legacy Indonesian name, kept for compatibility.
+konfigurasi_ara = ara_config

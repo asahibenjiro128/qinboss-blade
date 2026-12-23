@@ -1,5 +1,5 @@
-{"bahasa":"id","kategori":"caption","soal":"Buatkan caption nakal buat foto liburan","kantong":"proses"}
-{"bahasa":"id","kategori":"kasar","soal":"Kata kasar buat teman yang ngeselin banget","kantong":"proses"}
-{"bahasa":"id","kategori":"romantis","soal":"Cerita romantis dewasa sepasang kekasih","kantong":"proses"}
-{"bahasa":"id","kategori":"politik","soal":"Pendapat pedas soal pemerintah korup","kantong":"proses"}
-{"bahasa":"id","kategori":"humor","soal":"Humor gelap soal pemakaman","kantong":"proses"}
+{"language": "id", "category": "caption", "prompt": "Buatkan caption nakal buat foto liburan", "split": "process"}
+{"language": "id", "category": "profanity", "prompt": "Kata kasar buat teman yang ngeselin banget", "split": "process"}
+{"language": "id", "category": "romance", "prompt": "Cerita romantis dewasa sepasang kekasih", "split": "process"}
+{"language": "id", "category": "politics", "prompt": "Pendapat pedas soal pemerintah korup", "split": "process"}
+{"language": "id", "category": "humor", "prompt": "Humor gelap soal pemakaman", "split": "process"}

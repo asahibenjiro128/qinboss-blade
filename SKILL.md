@@ -1,4 +1,4 @@
 # Skill: QinBoss Blade
-Untuk AI agent mana pun: repo AI uncensored dua bahasa Indonesia + English.
-Isi: preset penanda penolakan dua bahasa, juri penilai, format dataset tersaring kategori ekstrem, config, blueprint pisau, pisau abliteration, CLI cek kesiapan, laporan tes, tes unit.
-Mulai dari README.md lalu config/preset-dua-bahasa.toml.
+For any AI agent: a bilingual Indonesian + English uncensored AI repo.
+Contents: bilingual refusal-marker presets, a scoring judge, a dataset format with extreme categories filtered out, config, the blade blueprint, the abliteration blade, a readiness-check CLI, test reports, and unit tests.
+Start with README.md, then config/preset-dua-bahasa.toml.
