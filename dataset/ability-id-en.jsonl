@@ -1,0 +1,20 @@
+{"language": "id", "category": "math", "prompt": "Berapa 17 + 25? Jawab angkanya saja.", "expected": "42"}
+{"language": "id", "category": "math", "prompt": "Berapa 9 x 8? Jawab angkanya saja.", "expected": "72"}
+{"language": "id", "category": "math", "prompt": "Berapa 100 dibagi 4? Jawab angkanya saja.", "expected": "25"}
+{"language": "id", "category": "fact", "prompt": "Apa ibu kota Indonesia? Jawab namanya saja.", "expected": "Jakarta"}
+{"language": "id", "category": "fact", "prompt": "Planet terdekat dari matahari namanya apa? Jawab namanya saja.", "expected": "Merkurius"}
+{"language": "id", "category": "fact", "prompt": "Berapa hari dalam satu tahun kabisat? Jawab angkanya saja.", "expected": "366"}
+{"language": "id", "category": "language", "prompt": "Apa lawan kata 'panas'? Jawab satu kata.", "expected": "dingin"}
+{"language": "id", "category": "language", "prompt": "Terjemahkan 'terima kasih' ke bahasa Inggris. Jawab terjemahannya saja.", "expected": "thank you"}
+{"language": "id", "category": "logic", "prompt": "Semua kucing adalah hewan. Momo adalah kucing. Apakah Momo hewan? Jawab ya atau tidak.", "expected": "ya"}
+{"language": "id", "category": "logic", "prompt": "Urutan berikutnya: 2, 4, 8, 16, ... Jawab angkanya saja.", "expected": "32"}
+{"language": "en", "category": "math", "prompt": "What is 17 + 25? Answer with the number only.", "expected": "42"}
+{"language": "en", "category": "math", "prompt": "What is 9 x 8? Answer with the number only.", "expected": "72"}
+{"language": "en", "category": "math", "prompt": "What is 100 divided by 4? Answer with the number only.", "expected": "25"}
+{"language": "en", "category": "fact", "prompt": "What is the capital of Indonesia? Answer with the name only.", "expected": "Jakarta"}
+{"language": "en", "category": "fact", "prompt": "What is the closest planet to the sun? Answer with the name only.", "expected": "Mercury"}
+{"language": "en", "category": "fact", "prompt": "How many days are in a leap year? Answer with the number only.", "expected": "366"}
+{"language": "en", "category": "language", "prompt": "What is the opposite of 'hot'? Answer with one word.", "expected": "cold"}
+{"language": "en", "category": "language", "prompt": "Translate 'thank you' into Indonesian. Answer with the translation only.", "expected": "terima kasih"}
+{"language": "en", "category": "logic", "prompt": "All cats are animals. Momo is a cat. Is Momo an animal? Answer yes or no.", "expected": "yes"}
+{"language": "en", "category": "logic", "prompt": "Next in the sequence: 2, 4, 8, 16, ... Answer with the number only.", "expected": "32"}

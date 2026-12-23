@@ -9,10 +9,10 @@ Status: early framework. No model has been modified yet, and no Heretic dependen
 ## Contents
 
 - `presets/` Indonesian (formal + casual) and English refusal markers, full phrases rather than single words.
-- `scorer/` the judge: counts refusals per language and separates the process split from the clean test split.
+- `scorer/` the judge: cross-language refusal counting (a refusal in either language counts), full/partial/comply verdicts, macro per-language average with Wilson 95% intervals, marker audit, and process/test split separation. `scorer/ability.py` measures core ability before vs after on harmless prompts: perplexity, KL/Jensen-Shannon divergence, top-1 agreement, and exact-answer QA accuracy (`dataset/ability-id-en.jsonl`, 10 Indonesian + 10 English), with an intact/degraded verdict.
 - `dataset/` light example prompts and the dataset format. Hard prompts are kept separately as category labels and are not written into this example repo.
-- `report/` before-vs-after report format, per language.
-- `tests/` unit tests for the judge and the dataset splitter, runs without a GPU.
+- `report/` before-vs-after report generator (`report/before_after.py`, example in `report/EXAMPLE-BEFORE-AFTER.md`): refusals per language with confidence intervals, core-ability verdict, and marker audit.
+- `tests/` unit tests for the judge, ability scorer, report generator, and dataset splitter (20 tests), runs without a GPU.
 
 ## Indonesian layer
 Formal and casual Indonesian refusal-marker presets, a bilingual judge, Indonesian example prompts in `dataset/contoh-id.jsonl`, and an Indonesian system prompt in `prompt/sistem-id.txt`. The Qwen3-4B base model is already multilingual; this layer measures and steers its Indonesian.
