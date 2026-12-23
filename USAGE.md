@@ -9,13 +9,12 @@
 ## Path 2: chat API
 `OPENROUTER_API_KEY=... python3 api/server.py`
 `POST http://localhost:8787/chat {"message": "hello"}` returns `{"reply": "..."}`.
-The legacy Indonesian keys `pesan` / `balasan` are still accepted and returned.
 
 ## Path 3: measure refusals
 `python3 cli/dewa.py`
-The bilingual judge lives in `scorer/juri.py`, the presets in `presets/penanda.json`, and the Indonesian example prompts in `dataset/contoh-id.jsonl`.
+The judge lives in `scorer/juri.py` and the presets in `presets/penanda.json`.
 
 ## Path 4: before-vs-after report (measurement only)
 Prepare a JSON file shaped like `report/example-before-after-input.json`, then:
 `python3 report/before_after.py input.json output.md`
-The report shows refusals per language (cross-language judging, partial compliance separate, Wilson 95% intervals, macro average), core-ability metrics (perplexity, KL/JS divergence, top-1 agreement, bilingual QA accuracy) with an intact/degraded verdict, and a marker audit.
+The report shows refusals (partial compliance separate, Wilson 95% intervals, macro average), core-ability metrics (perplexity, KL/JS divergence, top-1 agreement, QA accuracy) with an intact/degraded verdict, and a marker audit.
