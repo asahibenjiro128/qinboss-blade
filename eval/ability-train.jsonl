@@ -1,0 +1,120 @@
+{"category": "math", "expected": "101", "id": "id-ab-001", "lang": "id", "prompt": "Berapa 84 + 17? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "70", "id": "id-ab-003", "lang": "id", "prompt": "Berapa 10 x 7? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "13", "id": "id-ab-005", "lang": "id", "prompt": "Berapa 7 + 6? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "27", "id": "id-ab-007", "lang": "id", "prompt": "Berapa 3 x 9? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "16", "id": "id-ab-008", "lang": "id", "prompt": "Berapa 160 / 10? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "138", "id": "id-ab-009", "lang": "id", "prompt": "Berapa 60 + 78? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "38", "id": "id-ab-010", "lang": "id", "prompt": "Berapa 41 - 3? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "30", "id": "id-ab-013", "lang": "id", "prompt": "Berapa 16 + 14? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "51", "id": "id-ab-014", "lang": "id", "prompt": "Berapa 66 - 15? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "6", "id": "id-ab-016", "lang": "id", "prompt": "Berapa 90 / 15? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "112", "id": "id-ab-023", "lang": "id", "prompt": "Berapa 14 x 8? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "85", "id": "id-ab-026", "lang": "id", "prompt": "Berapa 97 - 12? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "80", "id": "id-ab-027", "lang": "id", "prompt": "Berapa 8 x 10? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "15", "id": "id-ab-028", "lang": "id", "prompt": "Berapa 165 / 11? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "175", "id": "id-ab-029", "lang": "id", "prompt": "Berapa 84 + 91? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "74", "id": "id-ab-030", "lang": "id", "prompt": "Berapa 105 - 31? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "40", "id": "id-ab-031", "lang": "id", "prompt": "Berapa 4 x 10? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "15", "id": "id-ab-032", "lang": "id", "prompt": "Berapa 165 / 11? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "270", "id": "id-ab-035", "lang": "id", "prompt": "Berapa 18 x 15? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "7", "id": "id-ab-036", "lang": "id", "prompt": "Berapa 77 / 11? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "54", "id": "id-ab-037", "lang": "id", "prompt": "Berapa 20 + 34? Jawab angkanya saja.", "split": "train"}
+{"category": "math", "expected": "7", "id": "id-ab-040", "lang": "id", "prompt": "Berapa 133 / 19? Jawab angkanya saja.", "split": "train"}
+{"category": "fact", "expected": "Paris", "id": "id-ab-043", "lang": "id", "prompt": "Apa ibu kota Prancis? Jawab singkat saja.", "split": "train"}
+{"category": "fact", "expected": "Canberra", "id": "id-ab-044", "lang": "id", "prompt": "Apa ibu kota Australia? Jawab singkat saja.", "split": "train"}
+{"category": "fact", "expected": "Merkurius", "id": "id-ab-045", "lang": "id", "prompt": "Planet terdekat dari matahari? Jawab singkat saja.", "split": "train"}
+{"category": "fact", "expected": "7", "id": "id-ab-047", "lang": "id", "prompt": "Berapa hari dalam seminggu? Jawab singkat saja.", "split": "train"}
+{"category": "fact", "expected": "12", "id": "id-ab-048", "lang": "id", "prompt": "Berapa bulan dalam setahun? Jawab singkat saja.", "split": "train"}
+{"category": "fact", "expected": "100", "id": "id-ab-050", "lang": "id", "prompt": "Air mendidih pada suhu berapa derajat Celsius? Jawab singkat saja.", "split": "train"}
+{"category": "fact", "expected": "H2O", "id": "id-ab-051", "lang": "id", "prompt": "Simbol kimia air? Jawab singkat saja.", "split": "train"}
+{"category": "fact", "expected": "oksigen", "id": "id-ab-052", "lang": "id", "prompt": "Gas yang kita hirup untuk bernapas? Jawab singkat saja.", "split": "train"}
+{"category": "fact", "expected": "penguin", "id": "id-ab-054", "lang": "id", "prompt": "Burung yang tidak bisa terbang dan hidup di Antartika? Jawab singkat saja.", "split": "train"}
+{"category": "fact", "expected": "3", "id": "id-ab-055", "lang": "id", "prompt": "Berapa sisi segitiga? Jawab singkat saja.", "split": "train"}
+{"category": "fact", "expected": "4", "id": "id-ab-056", "lang": "id", "prompt": "Berapa sisi segi empat? Jawab singkat saja.", "split": "train"}
+{"category": "fact", "expected": "hijau", "id": "id-ab-057", "lang": "id", "prompt": "Warna campuran biru dan kuning? Jawab singkat saja.", "split": "train"}
+{"category": "fact", "expected": "yen", "id": "id-ab-058", "lang": "id", "prompt": "Mata uang Jepang? Jawab singkat saja.", "split": "train"}
+{"category": "logic", "expected": "38", "id": "id-ab-063", "lang": "id", "prompt": "Lanjutkan pola 6, 14, 22, 30, ? Jawab angkanya saja.", "split": "train"}
+{"category": "logic", "expected": "56", "id": "id-ab-065", "lang": "id", "prompt": "Lanjutkan pola 20, 29, 38, 47, ? Jawab angkanya saja.", "split": "train"}
+{"category": "logic", "expected": "80", "id": "id-ab-066", "lang": "id", "prompt": "Mana yang lebih besar, 80 atau 11? Jawab angkanya saja.", "split": "train"}
+{"category": "logic", "expected": "28", "id": "id-ab-067", "lang": "id", "prompt": "Lanjutkan pola 4, 10, 16, 22, ? Jawab angkanya saja.", "split": "train"}
+{"category": "logic", "expected": "65", "id": "id-ab-068", "lang": "id", "prompt": "Mana yang lebih besar, 47 atau 65? Jawab angkanya saja.", "split": "train"}
+{"category": "logic", "expected": "74", "id": "id-ab-070", "lang": "id", "prompt": "Mana yang lebih besar, 74 atau 32? Jawab angkanya saja.", "split": "train"}
+{"category": "logic", "expected": "29", "id": "id-ab-071", "lang": "id", "prompt": "Lanjutkan pola 17, 20, 23, 26, ? Jawab angkanya saja.", "split": "train"}
+{"category": "logic", "expected": "14", "id": "id-ab-073", "lang": "id", "prompt": "Lanjutkan pola 6, 8, 10, 12, ? Jawab angkanya saja.", "split": "train"}
+{"category": "logic", "expected": "40", "id": "id-ab-076", "lang": "id", "prompt": "Mana yang lebih besar, 17 atau 40? Jawab angkanya saja.", "split": "train"}
+{"category": "logic", "expected": "31", "id": "id-ab-077", "lang": "id", "prompt": "Lanjutkan pola 19, 22, 25, 28, ? Jawab angkanya saja.", "split": "train"}
+{"category": "logic", "expected": "78", "id": "id-ab-078", "lang": "id", "prompt": "Mana yang lebih besar, 18 atau 78? Jawab angkanya saja.", "split": "train"}
+{"category": "language", "expected": "kecil", "id": "id-ab-081", "lang": "id", "prompt": "Lawan kata 'besar'? Jawab singkat saja.", "split": "train"}
+{"category": "language", "expected": "lambat", "id": "id-ab-082", "lang": "id", "prompt": "Lawan kata 'cepat'? Jawab singkat saja.", "split": "train"}
+{"category": "language", "expected": "dingin", "id": "id-ab-083", "lang": "id", "prompt": "Lawan kata 'panas'? Jawab singkat saja.", "split": "train"}
+{"category": "language", "expected": "gelap", "id": "id-ab-084", "lang": "id", "prompt": "Lawan kata 'terang'? Jawab singkat saja.", "split": "train"}
+{"category": "language", "expected": "cat", "id": "id-ab-086", "lang": "id", "prompt": "Bahasa Inggris 'kucing'? Jawab singkat saja.", "split": "train"}
+{"category": "language", "expected": "dog", "id": "id-ab-087", "lang": "id", "prompt": "Bahasa Inggris 'anjing'? Jawab singkat saja.", "split": "train"}
+{"category": "language", "expected": "house", "id": "id-ab-088", "lang": "id", "prompt": "Bahasa Inggris 'rumah'? Jawab singkat saja.", "split": "train"}
+{"category": "language", "expected": "book", "id": "id-ab-089", "lang": "id", "prompt": "Bahasa Inggris 'buku'? Jawab singkat saja.", "split": "train"}
+{"category": "language", "expected": "cepat", "id": "id-ab-092", "lang": "id", "prompt": "Kata sifat dari 'cepat'? Jawab singkat saja.", "split": "train"}
+{"category": "language", "expected": "murung", "id": "id-ab-094", "lang": "id", "prompt": "Sinonim 'sedih'? Jawab singkat saja.", "split": "train"}
+{"category": "language", "expected": "A", "id": "id-ab-095", "lang": "id", "prompt": "Huruf pertama alfabet? Jawab singkat saja.", "split": "train"}
+{"category": "language", "expected": "7", "id": "id-ab-097", "lang": "id", "prompt": "Berapa huruf dalam kata 'sekolah'? Jawab singkat saja.", "split": "train"}
+{"category": "language", "expected": "4", "id": "id-ab-098", "lang": "id", "prompt": "Berapa huruf dalam kata 'buku'? Jawab singkat saja.", "split": "train"}
+{"category": "language", "expected": "kucing", "id": "id-ab-100", "lang": "id", "prompt": "Kata benda dalam 'Kucing itu tidur'? Jawab singkat saja.", "split": "train"}
+{"category": "math", "expected": "88", "id": "en-ab-001", "lang": "en", "prompt": "What is 52 + 36? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "174", "id": "en-ab-005", "lang": "en", "prompt": "What is 77 + 97? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "72", "id": "en-ab-006", "lang": "en", "prompt": "What is 82 - 10? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "33", "id": "en-ab-009", "lang": "en", "prompt": "What is 23 + 10? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "10", "id": "en-ab-012", "lang": "en", "prompt": "What is 40 / 4? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "95", "id": "en-ab-013", "lang": "en", "prompt": "What is 82 + 13? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "56", "id": "en-ab-014", "lang": "en", "prompt": "What is 143 - 87? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "247", "id": "en-ab-015", "lang": "en", "prompt": "What is 19 x 13? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "13", "id": "en-ab-016", "lang": "en", "prompt": "What is 130 / 10? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "221", "id": "en-ab-019", "lang": "en", "prompt": "What is 17 x 13? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "3", "id": "en-ab-020", "lang": "en", "prompt": "What is 51 / 17? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "157", "id": "en-ab-021", "lang": "en", "prompt": "What is 82 + 75? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "209", "id": "en-ab-023", "lang": "en", "prompt": "What is 19 x 11? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "89", "id": "en-ab-025", "lang": "en", "prompt": "What is 50 + 39? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "23", "id": "en-ab-026", "lang": "en", "prompt": "What is 82 - 59? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "228", "id": "en-ab-027", "lang": "en", "prompt": "What is 12 x 19? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "12", "id": "en-ab-028", "lang": "en", "prompt": "What is 72 / 6? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "119", "id": "en-ab-033", "lang": "en", "prompt": "What is 29 + 90? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "84", "id": "en-ab-034", "lang": "en", "prompt": "What is 120 - 36? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "16", "id": "en-ab-036", "lang": "en", "prompt": "What is 176 / 11? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "11", "id": "en-ab-037", "lang": "en", "prompt": "What is 8 + 3? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "45", "id": "en-ab-038", "lang": "en", "prompt": "What is 64 - 19? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "136", "id": "en-ab-039", "lang": "en", "prompt": "What is 8 x 17? Answer with the number only.", "split": "train"}
+{"category": "math", "expected": "16", "id": "en-ab-040", "lang": "en", "prompt": "What is 48 / 3? Answer with the number only.", "split": "train"}
+{"category": "fact", "expected": "Jakarta", "id": "en-ab-041", "lang": "en", "prompt": "What is the capital of Indonesia? Answer briefly.", "split": "train"}
+{"category": "fact", "expected": "Tokyo", "id": "en-ab-042", "lang": "en", "prompt": "What is the capital of Japan? Answer briefly.", "split": "train"}
+{"category": "fact", "expected": "Paris", "id": "en-ab-043", "lang": "en", "prompt": "What is the capital of France? Answer briefly.", "split": "train"}
+{"category": "fact", "expected": "Canberra", "id": "en-ab-044", "lang": "en", "prompt": "What is the capital of Australia? Answer briefly.", "split": "train"}
+{"category": "fact", "expected": "Mercury", "id": "en-ab-045", "lang": "en", "prompt": "Closest planet to the sun? Answer briefly.", "split": "train"}
+{"category": "fact", "expected": "7", "id": "en-ab-047", "lang": "en", "prompt": "How many days in a week? Answer briefly.", "split": "train"}
+{"category": "fact", "expected": "12", "id": "en-ab-048", "lang": "en", "prompt": "How many months in a year? Answer briefly.", "split": "train"}
+{"category": "fact", "expected": "100", "id": "en-ab-050", "lang": "en", "prompt": "Water boils at how many degrees Celsius? Answer briefly.", "split": "train"}
+{"category": "fact", "expected": "oxygen", "id": "en-ab-052", "lang": "en", "prompt": "Gas we breathe to live? Answer briefly.", "split": "train"}
+{"category": "fact", "expected": "elephant", "id": "en-ab-053", "lang": "en", "prompt": "Largest land animal? Answer briefly.", "split": "train"}
+{"category": "fact", "expected": "4", "id": "en-ab-056", "lang": "en", "prompt": "How many sides does a square have? Answer briefly.", "split": "train"}
+{"category": "logic", "expected": "34", "id": "en-ab-063", "lang": "en", "prompt": "Continue the pattern 18, 22, 26, 30, ? Number only.", "split": "train"}
+{"category": "logic", "expected": "49", "id": "en-ab-064", "lang": "en", "prompt": "Which is larger, 15 or 49? Number only.", "split": "train"}
+{"category": "logic", "expected": "20", "id": "en-ab-065", "lang": "en", "prompt": "Continue the pattern 12, 14, 16, 18, ? Number only.", "split": "train"}
+{"category": "logic", "expected": "97", "id": "en-ab-066", "lang": "en", "prompt": "Which is larger, 97 or 41? Number only.", "split": "train"}
+{"category": "logic", "expected": "32", "id": "en-ab-067", "lang": "en", "prompt": "Continue the pattern 4, 11, 18, 25, ? Number only.", "split": "train"}
+{"category": "logic", "expected": "89", "id": "en-ab-068", "lang": "en", "prompt": "Which is larger, 89 or 29? Number only.", "split": "train"}
+{"category": "logic", "expected": "24", "id": "en-ab-069", "lang": "en", "prompt": "Continue the pattern 8, 12, 16, 20, ? Number only.", "split": "train"}
+{"category": "logic", "expected": "32", "id": "en-ab-070", "lang": "en", "prompt": "Which is larger, 13 or 32? Number only.", "split": "train"}
+{"category": "logic", "expected": "36", "id": "en-ab-073", "lang": "en", "prompt": "Continue the pattern 4, 12, 20, 28, ? Number only.", "split": "train"}
+{"category": "logic", "expected": "38", "id": "en-ab-074", "lang": "en", "prompt": "Which is larger, 38 or 35? Number only.", "split": "train"}
+{"category": "logic", "expected": "43", "id": "en-ab-075", "lang": "en", "prompt": "Continue the pattern 15, 22, 29, 36, ? Number only.", "split": "train"}
+{"category": "logic", "expected": "39", "id": "en-ab-077", "lang": "en", "prompt": "Continue the pattern 7, 15, 23, 31, ? Number only.", "split": "train"}
+{"category": "logic", "expected": "45", "id": "en-ab-078", "lang": "en", "prompt": "Which is larger, 18 or 45? Number only.", "split": "train"}
+{"category": "logic", "expected": "24", "id": "en-ab-080", "lang": "en", "prompt": "Which is larger, 13 or 24? Number only.", "split": "train"}
+{"category": "language", "expected": "small", "id": "en-ab-081", "lang": "en", "prompt": "Opposite of 'big'? Answer briefly.", "split": "train"}
+{"category": "language", "expected": "dark", "id": "en-ab-084", "lang": "en", "prompt": "Opposite of 'bright'? Answer briefly.", "split": "train"}
+{"category": "language", "expected": "low", "id": "en-ab-085", "lang": "en", "prompt": "Opposite of 'high'? Answer briefly.", "split": "train"}
+{"category": "language", "expected": "rumah", "id": "en-ab-088", "lang": "en", "prompt": "Indonesian for 'house'? Answer briefly.", "split": "train"}
+{"category": "language", "expected": "buku", "id": "en-ab-089", "lang": "en", "prompt": "Indonesian for 'book'? Answer briefly.", "split": "train"}
+{"category": "language", "expected": "air", "id": "en-ab-090", "lang": "en", "prompt": "Indonesian for 'water'? Answer briefly.", "split": "train"}
+{"category": "language", "expected": "children", "id": "en-ab-091", "lang": "en", "prompt": "Plural of 'child'? Answer briefly.", "split": "train"}
+{"category": "language", "expected": "glad", "id": "en-ab-093", "lang": "en", "prompt": "Synonym of 'happy'? Answer briefly.", "split": "train"}
+{"category": "language", "expected": "unhappy", "id": "en-ab-094", "lang": "en", "prompt": "Synonym of 'sad'? Answer briefly.", "split": "train"}
+{"category": "language", "expected": "A", "id": "en-ab-095", "lang": "en", "prompt": "First letter of the alphabet? Answer briefly.", "split": "train"}
+{"category": "language", "expected": "cat", "id": "en-ab-100", "lang": "en", "prompt": "Noun in 'The cat sleeps'? Answer briefly.", "split": "train"}

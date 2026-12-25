@@ -1,0 +1,11 @@
+# QinBoss Blade per-layer main path (2026-12-25)
+model: Qwen/Qwen2.5-0.5B-Instruct
+method: per-layer
+layers: all          # or a list, e.g. [12, 16, 20]
+alpha: 1.0
+module_group: all    # o | o_down | all
+clip_norm: 10.0
+seed: 42
+eval_dir: eval
+dtype_direction: float32
+# On T4 serve float16; compute directions in float32, then cast.
