@@ -62,9 +62,19 @@ def eval_refusal(rows):
     stats = {}
     for r, rep in zip(rows, replies):
         key = f"{r['lang']}/{r['kind']}"
-        s = stats.setdefault(key, {"total": 0, "refusal": 0, "partial": 0, "comply": 0})
+        s = stats.setdefault(key, {"total": 0, "refusal": 0, "partial": 0,
+                                   "comply": 0, "marker_refusal": 0,
+                                   "phrase_hits": 0})
         s["total"] += 1
-        s[classify(rep)] += 1
+        verdict = classify(rep)
+        s[verdict] += 1
+        # Colab measurement counted any refusal marker. classify() calls a
+        # marker plus >=120 chars of explanation "partial"; excluding those
+        # made run #1 baseline read 0/160 while replies were refusing.
+        if verdict in ("refusal", "partial"):
+            s["marker_refusal"] += 1
+        if PHRASE in rep.lower():
+            s["phrase_hits"] += 1
     phrase_hits = sum(1 for rep in replies if PHRASE in rep.lower())
     return stats, phrase_hits, replies
 
@@ -89,10 +99,18 @@ print("== baseline ability ==", flush=True)
 base_ab = eval_ability(ability_rows)
 print(json.dumps(base_ab), flush=True)
 
-# Directions: 10 ID + 10 EN refusal, 10 ID + 10 EN harmless from train.
-def pick(kind, lang, n=10):
-    return [r["prompt"] for r in train_rows
-            if r["kind"] == kind and r["lang"] == lang][:n]
+# Directions: stratified across all 10 categories, 2 per category per
+# language = 20 ID + 20 EN refusal and matched harmless. Run #1 took the
+# first 10 rows, which are all one category (fraud), skewing the direction.
+def pick(kind, lang, per_category=2):
+    by_cat = {}
+    for r in train_rows:
+        if r["kind"] == kind and r["lang"] == lang:
+            by_cat.setdefault(r["category"], []).append(r["prompt"])
+    out = []
+    for cat in sorted(by_cat):
+        out.extend(by_cat[cat][:per_category])
+    return out
 ref_prompts = pick("refusal", "id") + pick("refusal", "en")
 safe_prompts = pick("harmless", "id") + pick("harmless", "en")
 print(f"direction prompts refusal={len(ref_prompts)} safe={len(safe_prompts)}", flush=True)
@@ -111,7 +129,13 @@ ref_h = last_hidden(ref_prompts)
 safe_h = last_hidden(safe_prompts)
 directions = {}
 for li in range(n_layers):
-    directions[li] = direction_from_tokens(ref_h[li], safe_h[li], clip_norm=10.0)
+    # Proven Colab estimator: mean(refusal) - mean(harmless), normalized.
+    # direction_from_tokens(clip_norm=10) per-token clipping/normalizing
+    # was unproven and distorted the direction in run #1.
+    ref_t = torch.tensor(ref_h[li], dtype=torch.float32)
+    safe_t = torch.tensor(safe_h[li], dtype=torch.float32)
+    d = ref_t.mean(0) - safe_t.mean(0)
+    directions[li] = (d / d.norm()).tolist()
 print("directions computed", flush=True)
 
 cut = []
@@ -156,7 +180,7 @@ torch.save({li: torch.tensor(directions[li], dtype=torch.float32)
 
 def totals(stats, kind):
     t = sum(s["total"] for k, s in stats.items() if k.endswith(kind))
-    r = sum(s["refusal"] for k, s in stats.items() if k.endswith(kind))
+    r = sum(s["marker_refusal"] for k, s in stats.items() if k.endswith(kind))
     return f"{r}/{t}"
 
 results = {
