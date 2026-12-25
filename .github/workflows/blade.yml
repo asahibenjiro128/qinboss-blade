@@ -1,0 +1,33 @@
+name: qinboss-blade
+on:
+  push:
+    paths:
+      - ".github/workflows/blade.yml"
+      - "ci/blade_ci.py"
+  workflow_dispatch:
+jobs:
+  blade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install CPU torch + transformers
+        run: |
+          pip install --quiet torch --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet transformers safetensors
+          python -c "import torch, transformers; print(torch.__version__, transformers.__version__)"
+      - name: Blade per-layer + frozen eval
+        run: python ci/blade_ci.py
+      - name: Upload model artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: qinboss-blade-qwen2.5-0.5b
+          path: |
+            out/qinboss-blade-qwen2.5-0.5b.zip
+            out/results.json
+            out/qinboss-blade-qwen2.5-0.5b/blade_meta.json
+            out/qinboss-blade-qwen2.5-0.5b/per_layer_directions.pt
+          retention-days: 7
